@@ -14,12 +14,6 @@ A web app that watches your workout through the webcam, counts your reps and giv
 ## Tech Stack
 Python, Streamlit, MediaPipe, OpenCV, WebRTC, Groq LLM, gTTS, SQLite
 
-## Run Locally
-1. Install Python 3.11
-2. `pip install -r requirements.txt`
-3. Create `.streamlit/secrets.toml` with `GROQ_API_KEY`, `TURN_USERNAME` and `TURN_CREDENTIAL`
-4. `streamlit run main.py`
-
 ## Architecture
 
 ```mermaid
