@@ -210,8 +210,8 @@ def main():
                     {"urls": ["stun:stun.l.google.com:19302"]},
                     {
                         "urls": [
-                            "turn:YOUR_HOST.metered.live:80",
-                            "turn:YOUR_HOST.metered.live:443?transport=tcp",
+                            "turn:standard.relay.metered.ca:80",
+                            "turn:standard.relay.metered.ca:443?transport=tcp",
                         ],
                         "username": st.secrets["TURN_USERNAME"],
                         "credential": st.secrets["TURN_CREDENTIAL"],
